@@ -1,0 +1,12 @@
+# Change the blog title and tagline here.
+title: "Jackie's Data Notes"
+description: "Tracking my progress as a Data Scientist in the age of AI."
+author: "Jackie Kim"
+url: "https://jackkim19.github.io"
+baseurl: ""
+permalink: /posts/:title/
+markdown: kramdown
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

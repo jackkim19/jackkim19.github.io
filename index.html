@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<section class="hero">
+  <h1>{{ site.title }}</h1>
+  <p>{{ site.description }}</p>
+</section>
+
+{% assign featured = site.posts.first %}
+{% if featured %}
+<a class="card featured" href="{{ featured.url | relative_url }}">
+  <span class="meta">Latest · {{ featured.date | date: "%B %-d, %Y" }}</span>
+  <h2>{{ featured.title }}</h2>
+  <p>{{ featured.summary }}</p>
+  <span class="more">Read →</span>
+</a>
+{% endif %}
+
+<section class="grid">
+  {% for post in site.posts offset:1 %}
+  <a class="card" href="{{ post.url | relative_url }}">
+    <span class="meta">{{ post.date | date: "%B %-d, %Y" }}</span>
+    <h3>{{ post.title }}</h3>
+    <p>{{ post.summary }}</p>
+  </a>
+  {% endfor %}
+</section>
